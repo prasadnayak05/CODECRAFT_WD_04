@@ -1,0 +1,23 @@
+body {
+  font-family: sans-serif;
+  background: rgb(121, 121, 228);
+  text-align: center;
+  padding: 2rem;
+  margin: 0;
+}
+.container {
+  max-width: 400px;
+  margin: auto;
+}
+input, button {
+  padding: 0.5rem;
+  font-size: 1rem;
+  margin: 0.5rem;
+}
+#weather {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+.error {
+  color: rgb(38, 159, 192);
+}
